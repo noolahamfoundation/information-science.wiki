@@ -71,10 +71,17 @@
 * Digital Repository - எண்ணிமக் களஞ்சியம்
 * Digital Library - எண்ணிம நூலகம்
 * Digital Archive - எண்ணிம ஆவணகம்
+* Digital curation
 
 == இணைப்புத் தரவு (Linked Data) ==
 * Semantic Web - பொருளுணர் வலை
 * Linked Data - இணைப்புத் தரவு
+
+== பண்பாட்டு மரபுவளம் ==
+* Cultural Heritage - பண்பாட்டு மரபுவளம்
+* Cultural Memory - பண்பாட்டு நினைவு
+
+== இயற்கை மரபுவளம் (Natural Heritage) ==
 	
 == இணைத் துறைகள் (Related Fields) ==
 * Historiography - வரலாற்றியல் 
@@ -85,3 +92,4 @@
 * ஊடகவியல்
 * Communication - தொடர்பாடல்
 * நாட்டுப்புறவியல்
+* Ethnography
