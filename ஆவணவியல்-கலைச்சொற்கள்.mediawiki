@@ -77,9 +77,14 @@
 * Semantic Web - பொருளுணர் வலை
 * Linked Data - இணைப்புத் தரவு
 
-== பண்பாட்டு மரபுவளம் ==
-* Cultural Heritage - பண்பாட்டு மரபுவளம்
+== பண்பாட்டு மரபுவளம் (Cultural Heritage Resource) ==
+* Cultural Resource / Cultural Heritage Resource - பண்பாட்டு வளம், பண்பாட்டு மரபுவளம்
+* Cultural Heritage - பண்பாட்டு மரபுரிமை
 * Cultural Memory - பண்பாட்டு நினைவு
+* Cultural Object - பண்பாட்டுப் பொருள்
+* Cultural Monument - பண்பாட்டு நினைவுச் சின்னம்
+* Cultural Site - பண்பாட்டுத் களம்
+* Cultural Landscapes -பண்பாட்டுத் திணைகள்
 
 == இயற்கை மரபுவளம் (Natural Heritage) ==
 	
