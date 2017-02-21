@@ -4,7 +4,7 @@
 * Knowledge - அறிவு
 * Knowledge Base - அறிவுத் தளம்
 * Knowledge Management - அறிவு மேலாண்மை
-* Knowledge Society	அறிவுசார் சமூகம்	அறிவுச் சமூகம்
+* Knowledge Society	அறிவுசார் சமூகம், அறிவுச் சமூகம்
 
 == ஆவணவியல் (Documentation Studies) ==
 * Document - ஆவணம்
