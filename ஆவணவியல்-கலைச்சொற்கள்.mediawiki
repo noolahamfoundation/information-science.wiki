@@ -92,9 +92,11 @@
 * Historiography - வரலாற்றியல் 
 * History - வரலாறு
 * Humanities - மானிடவியல்
-* தொல்லியல், தொல்பொருளியல்
-* மொழியியல்
-* ஊடகவியல்
+* Archaeology - தொல்லியல், தொல்பொருளியல்
+* Linguistics - மொழியியல்
+* Media Studies - ஊடகவியல்
 * Communication - தொடர்பாடல்
-* நாட்டுப்புறவியல்
-* Ethnography
+* Folklore - நாட்டுப்புறவியல்
+* Anthropology - மானிடவியல்
+    * Cultural Anthropology - பண்பாட்டு மானிடவியல்
+* Ethnography - இனவரைவியல்
